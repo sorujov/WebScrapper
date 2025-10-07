@@ -1,0 +1,50 @@
+# ============================================
+# Telegram Channels Configuration
+# Azerbaijani Telegram channels to monitor
+# ============================================
+
+channels:
+  # News Agencies
+  - name: "Report AZ"
+    username: "reportnewsaz"
+    category: "news"
+    enabled: true
+
+  - name: "APA News"
+    username: "apanewsaz"
+    category: "news"
+    enabled: true
+
+  - name: "Trend News"
+    username: "trendnewsagency"
+    category: "news"
+    enabled: true
+
+  # Government & Regulatory
+  - name: "Azerbaijan Economy Ministry"
+    username: "economy_az"
+    category: "government"
+    enabled: true
+
+  # Telecom & Tech
+  - name: "Azercell Official"
+    username: "azercellofficial"
+    category: "telecom"
+    enabled: false  # Enable if channel exists
+
+  - name: "Nar Mobile"
+    username: "narmobile"
+    category: "telecom"
+    enabled: false  # Enable if channel exists
+
+  - name: "Bakcell"
+    username: "bakcell"
+    category: "telecom"
+    enabled: false  # Enable if channel exists
+
+# Scraping settings
+settings:
+  max_messages_per_channel: 100  # Maximum messages to fetch per channel
+  days_back: 7  # How many days back to scrape
+  include_media: false  # Whether to download media files
+  delay_between_channels: 3  # Seconds between channel requests

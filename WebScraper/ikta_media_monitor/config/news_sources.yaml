@@ -1,0 +1,52 @@
+# ============================================
+# News Sources Configuration
+# Azerbaijani news websites to monitor
+# ============================================
+
+sources:
+  - name: "APA"
+    url: "https://apa.az"
+    language: "az"
+    enabled: true
+    selectors:
+      article_list: "div.news-item, article, div.item"
+      title: "h2, h3, a.title, div.title"
+      link: "a"
+      date: "span.date, time, div.date"
+
+  - name: "Trend"
+    url: "https://az.trend.az"
+    language: "az"
+    enabled: true
+    selectors:
+      article_list: "div.news-item, article"
+      title: "h2, h3"
+      link: "a"
+      date: "span.date, time"
+
+  - name: "Report"
+    url: "https://report.az"
+    language: "az"
+    enabled: true
+    selectors:
+      article_list: "div.news-item, article"
+      title: "h2, h3"
+      link: "a"
+      date: "span.date, time"
+
+  - name: "Azernews"
+    url: "https://www.azernews.az"
+    language: "az"
+    enabled: true
+    selectors:
+      article_list: "article, div.post"
+      title: "h2, h3"
+      link: "a"
+      date: "span.date, time"
+
+# Scraping settings
+settings:
+  delay_between_requests: 2  # seconds
+  timeout: 30  # seconds
+  max_articles_per_source: 50
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"

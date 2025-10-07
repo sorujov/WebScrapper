@@ -1,0 +1,71 @@
+# ============================================
+# IKTA Media Monitor - Dependencies
+# PHASE-0 Foundation Setup
+# ============================================
+
+# Core Web Scraping
+requests==2.32.5
+bs4==0.0.2
+lxml==5.1.0
+selenium==4.15.2
+telethon==1.41.2
+chardet==5.2.0
+
+# Social Media Scraping
+instaloader==4.10.3
+
+# Data Processing
+# pandas==2.3.3
+# numpy
+
+# AI/NLP Analysis
+openai==1.6.1
+
+# Configuration & Environment
+python-dotenv==1.0.0
+pyyaml==6.0.3
+
+# Task Scheduling
+schedule==1.2.1
+APScheduler==3.10.4
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Email
+secure-smtplib==0.1.1
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3.post1
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Code Quality
+black==23.12.1
+flake8==6.1.0
+mypy==1.7.1
+
+# Logging
+colorlog==6.8.0
+
+# HTTP Client Enhancements
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Rate Limiting
+ratelimit==2.2.1
+
+# Data Validation
+pydantic==2.41.1
+
+# Browser Automation (for Selenium)
+webdriver-manager==4.0.1
+
+# character encoding detection
+chardet==5.2.0
