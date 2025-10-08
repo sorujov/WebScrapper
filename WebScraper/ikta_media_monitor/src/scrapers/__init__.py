@@ -2,15 +2,13 @@
 Scrapers Package
 ================
 
-Web scraping modules for different platforms:
-- SC-NEWS: News websites scraper
-- SC-TELE: Telegram scraper (Phase 1.2)
-- SC-FB: Facebook scraper (Phase 1.3)
-- SC-IG: Instagram scraper (Phase 1.4)
-- SC-LNKD: LinkedIn scraper (Phase 1.5)
-- SC-TWTR: Twitter/X scraper (Phase 1.6)
+Active scrapers:
+- SC-WEB: Google Custom Search
+- SC-TELE: Telegram channels
 """
 
-from .news_scraper import NewsScraper
+from .web_search_scraper import WebSearchScraper
+from .telegram_scraper import TelegramScraper
 
-__all__ = ['NewsScraper']
+__all__ = ['WebSearchScraper', 'TelegramScraper']
+

@@ -9,7 +9,9 @@ Core utilities for IKTA Media Monitor:
 - Scheduler (UT-SCHED)
 """
 
-from .config import Config
-from .logger import setup_logger, get_logger
+from .config import Config, get_config
 
-__all__ = ['Config', 'setup_logger', 'get_logger']
+# Avoid importing `logger` at package import time to prevent heavy
+# optional dependencies being required when only `config` is needed.
+# Import logger functions lazily in callers via `from src.utils import get_logger`
+__all__ = ['Config', 'get_config']

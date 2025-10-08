@@ -6,7 +6,8 @@
 # Core Web Scraping
 requests==2.32.5
 bs4==0.0.2
-lxml==5.1.0
+# lxml omitted to avoid native build issues on Windows without libxml2
+# If you need lxml, install it separately via a compatible wheel or ensure libxml2/dev tools are present
 selenium==4.15.2
 telethon==1.41.2
 chardet==5.2.0
@@ -62,7 +63,7 @@ aiohttp==3.9.1
 ratelimit==2.2.1
 
 # Data Validation
-pydantic==2.41.1
+pydantic==2.12.5
 
 # Browser Automation (for Selenium)
 webdriver-manager==4.0.1

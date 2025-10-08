@@ -21,6 +21,8 @@ from datetime import datetime
 from typing import Optional
 import colorlog
 
+from src.utils.config import get_config
+
 
 class LoggerManager:
     """
@@ -39,7 +41,12 @@ class LoggerManager:
     def __init__(self):
         if not self._initialized:
             self._loggers = {}
-            self._log_dir = Path("logs")
+            # Default log dir: prefer value from Config if available
+            try:
+                cfg = get_config()
+                self._log_dir = Path(cfg.logs_dir)
+            except Exception:
+                self._log_dir = Path("logs")
             self._log_level = logging.INFO
             self._max_bytes = 10 * 1024 * 1024  # 10 MB
             self._backup_count = 5
@@ -48,7 +55,7 @@ class LoggerManager:
     def configure(
         self,
         log_level: str = "INFO",
-        log_dir: str = "logs",
+        log_dir: Optional[str] = None,
         max_size_mb: int = 10,
         backup_count: int = 5
     ) -> None:
@@ -62,7 +69,15 @@ class LoggerManager:
             backup_count: Number of backup files to keep
         """
         self._log_level = getattr(logging, log_level.upper(), logging.INFO)
-        self._log_dir = Path(log_dir)
+        # If no explicit log_dir provided, prefer Config value
+        if log_dir:
+            self._log_dir = Path(log_dir)
+        else:
+            try:
+                cfg = get_config()
+                self._log_dir = Path(cfg.logs_dir)
+            except Exception:
+                self._log_dir = Path("logs")
         self._max_bytes = max_size_mb * 1024 * 1024
         self._backup_count = backup_count
 

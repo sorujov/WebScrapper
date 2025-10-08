@@ -38,7 +38,17 @@ class TelegramScraper:
         """
         self.logger = get_logger(__name__)
         self.config = Config()
-        self.config_file = Path(config_file)
+        # Resolve config file relative to project root when a relative path is provided
+        orig_path = Path(config_file)
+        if orig_path.is_absolute():
+            self.config_file = orig_path
+        else:
+            # If user passed 'config/..' remove redundant 'config' to avoid duplication
+            try:
+                rel = orig_path.relative_to('config')
+                self.config_file = self.config.config_dir / rel
+            except Exception:
+                self.config_file = self.config.config_dir / orig_path
 
         # Load channels configuration
         self.channels = self._load_channels()
@@ -91,8 +101,8 @@ class TelegramScraper:
                 self.logger.error("Get them from: https://my.telegram.org/apps")
                 return False
 
-            # Create session directory
-            session_dir = Path("data/.sessions")
+            # Create session directory inside project data
+            session_dir = self.config.project_root / "data" / ".sessions"
             session_dir.mkdir(parents=True, exist_ok=True)
             session_path = session_dir / "ikta_monitor"
 

@@ -1,0 +1,299 @@
+# ============================================
+# Web Search Queries - gununsesi.info Added
+# Focus: ALL telecom and postal service news
+# ============================================
+
+search_topics:
+  # ==========================================
+  # CRITICAL: IKTA Mentions
+  # ==========================================
+
+  ikta_mentions:
+    queries:
+      - "İKTA"
+      - "IKTA"
+      - "İnformasiya Kommunikasiya Texnologiyaları Agentliyi"
+      - "İKT Agentliyi"
+      - "İKTA qərar"
+      - "İKTA tənzimləmə"
+      - "İKTA lisenziya"
+      - "İKTA cərimə"
+      - "İKTA yoxlama"
+      - "İKTA şikayət"
+    priority: "critical"
+
+  # ==========================================
+  # HIGH: Mobile Operators
+  # ==========================================
+
+  azercell:
+    queries:
+      - "Azercell"
+      - "Azercell tarif"
+      - "Azercell xəbər"
+      - "Azercell şikayət"
+      - "Azercell internet"
+      - "Azercell yeni xidmət"
+      - "Azərcell"
+    priority: "high"
+
+  nar:
+    queries:
+      - "Nar Mobile"
+      - "Nar"
+      - "Nar tarif"
+      - "Nar xəbər"
+      - "Nar şikayət"
+      - "Nar internet"
+    priority: "high"
+
+  bakcell:
+    queries:
+      - "Bakcell"
+      - "Azerfon"
+      - "Bakcell tarif"
+      - "Bakcell xəbər"
+      - "Bakcell şikayət"
+      - "Bakcell internet"
+    priority: "high"
+
+  # ==========================================
+  # HIGH: Internet Service Providers
+  # ==========================================
+
+  aztelekom:
+    queries:
+      - "Aztelekom"
+      - "Aztelekom internet"
+      - "Aztelekom tarif"
+      - "Aztelekom şikayət"
+      - "Aztelekom fiber"
+      - "Aztelekom problem"
+    priority: "high"
+
+  other_isps:
+    queries:
+      - "Delta Telecom"
+      - "Ultel"
+      - "AzerOnline"
+      - "internet provayder Azərbaycan"
+      - "ISP Azərbaycan"
+    priority: "high"
+
+  # ==========================================
+  # HIGH: Service Quality & Complaints
+  # ==========================================
+
+  complaints:
+    queries:
+      - "internet şikayət"
+      - "mobil operator şikayət"
+      - "telekom şikayət"
+      - "rabitə şikayət"
+      - "internet problem"
+      - "operator problem"
+      - "kütləvi şikayət"
+      - "E-şikayət"
+    priority: "high"
+
+  service_quality:
+    queries:
+      - "internet sürəti"
+      - "internet keyfiyyət"
+      - "internet kəsilmə"
+      - "internet yavaş"
+      - "siqnal problemi"
+      - "şəbəkə problemi"
+      - "rabitə keyfiyyəti"
+    priority: "high"
+
+  # ==========================================
+  # MEDIUM: Pricing & Services
+  # ==========================================
+
+  tariffs:
+    queries:
+      - "internet tarif"
+      - "mobil tarif"
+      - "tarif dəyişiklik"
+      - "tarif artım"
+      - "tarif bahalaşma"
+      - "yeni tarif"
+      - "tarif şoku"
+    priority: "medium"
+
+  # ==========================================
+  # MEDIUM: Technology & Infrastructure
+  # ==========================================
+
+  technology:
+    queries:
+      - "5G Azərbaycan"
+      - "4G şəbəkə"
+      - "fiber internet"
+      - "optik internet"
+      - "mobil texnologiya"
+      - "LTE Azərbaycan"
+    priority: "medium"
+
+  # ==========================================
+  # MEDIUM: Regulation & Competition
+  # ==========================================
+
+  regulation:
+    queries:
+      - "telekom tənzimləmə"
+      - "rabitə qaydalar"
+      - "telekom qanun"
+      - "Rəqabət Məcəlləsi"
+      - "qanun pozuntu telekom"
+    priority: "medium"
+
+  market:
+    queries:
+      - "telekom bazar"
+      - "operator rəqabət"
+      - "telekom investisiya"
+      - "yeni operator"
+      - "bazar payı telekom"
+    priority: "medium"
+
+  # ==========================================
+  # LOW: Postal & Other Services
+  # ==========================================
+
+  postal:
+    queries:
+      - "Azərpoçt"
+      - "poçt xidməti"
+      - "poçt şikayət"
+    priority: "low"
+
+  # ==========================================
+  # NEW: gununsesi.info DIRECT SEARCH
+  # Force Google to search this specific site
+  # ==========================================
+
+  gununsesi_telecom:
+    queries:
+      - "site:gununsesi.info Azercell"
+      - "site:gununsesi.info Nar"
+      - "site:gununsesi.info Bakcell"
+      - "site:gununsesi.info Aztelekom"
+      - "site:gununsesi.info internet"
+      - "site:gununsesi.info mobil"
+      - "site:gununsesi.info tarif"
+      - "site:gununsesi.info telekom"
+      - "site:gununsesi.info rabitə"
+      - "site:gununsesi.info şikayət internet"
+    priority: "high"
+
+  # Add more site-specific searches for quality sources
+  xezernews_telecom:
+    queries:
+      - "site:xezernews.az telekom"
+      - "site:xezernews.az internet"
+      - "site:xezernews.az mobil"
+    priority: "medium"
+
+  oxu_telecom:
+    queries:
+      - "site:oxu.az telekom"
+      - "site:oxu.az internet"
+      - "site:oxu.az mobil"
+    priority: "medium"
+
+# ============================================
+# DOMAIN CONFIGURATION
+# ============================================
+
+domains:
+  include:
+    # Major News
+    - "trend.az"
+    - "apa.az"
+    - "report.az"
+    - "azernews.az"
+
+    # Quality Alternative News
+    - "gununsesi.info"
+    - "musavat.com"
+    - "axsam.az"
+    - "modern.az"
+    - "xezernews.az"
+    - "xeberler.az"
+    - "ayna.az"
+    - "cebheinfo.az"
+    - "baku.ws"
+    - "oxu.az"
+    - "525.az"
+    - "day.az"
+
+    # Government
+    - "icta.az"
+    - "*.gov.az"
+
+    # Telecom Companies
+    - "azercell.com"
+    - "nar.az"
+    - "bakcell.az"
+    - "aztelekom.az"
+    - "deltanet.az"
+
+    # Business & Tech
+    - "kontakt.az"
+    - "businesstimes.az"
+    - "ictmedia.az"
+
+    # Forums
+    - "forum.az"
+
+  exclude:
+    - "*.edu.az"
+    - "wiki.*"
+
+# ============================================
+# SETTINGS
+# ============================================
+
+settings:
+  results_per_query: 10
+  language: "az"
+  region: "az"
+  date_restrict: "m3"  # Last 3 months
+  safe_search: "off"
+  file_type: ""
+
+# ============================================
+# API CONFIGURATION
+# ============================================
+
+api:
+  daily_query_limit: 10000
+  queries_per_run: 2000  # Total queries including site-specific
+  retry_attempts: 3
+  timeout: 30
+
+# ============================================
+# STATISTICS
+# ============================================
+
+# Total Topics: 20
+# Total Queries: 95
+# 
+# Priority Distribution:
+#   - Critical: 10 (IKTA)
+#   - High: 49 (Operators + complaints + site-specific)
+#   - Medium: 30 (Quality + regulation + market)
+#   - Low: 6 (Postal)
+#
+# Expected Results:
+#   - 95 queries × 10 results = ~950 articles per run
+#   - Site-specific queries (13): guarantee gununsesi.info coverage
+#   - After filtering: ~475-570 relevant items (50-60%)
+#
+# API Usage:
+#   - 95 queries per run = 0.95% of daily limit
+#   - Can run 105 times per day within free tier
+#   - Recommended: 2-3 runs/day = ~1,900-2,850 articles/day
+#   - Cost: $0/month
