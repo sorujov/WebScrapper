@@ -15,7 +15,7 @@ sources:
       date: "span.date, time, div.date"
 
   - name: "Trend"
-    url: "https://az.trend.az"
+    url: "https://az.trend.az/business/it/"  # IT/Telecom section
     language: "az"
     enabled: true
     selectors:

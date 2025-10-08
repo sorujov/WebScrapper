@@ -1,0 +1,300 @@
+# ============================================
+# Enhanced Keywords Configuration
+# ============================================
+
+entities:
+  ikta:
+    names:
+      - "IKTA"
+      - "İKTA"
+      - "ICTA"  # English variation
+      - "İnformasiya Kommunikasiya Texnologiyaları Agentliyi"
+      - "İKT Agentliyi"
+      - "İnformasiya və Kommunikasiya Texnologiyaları Agentliyi"
+      - "Rabitə Agentliyi"
+    aliases:
+      - "telekom agentliyi"
+      - "rabitə agentliyi"
+      - "tənzimləyici"
+      - "regulator"
+    category: "government"
+    priority: "high"
+    
+  azercell:
+    names:
+      - "Azercell"
+      - "Azərcell"
+      - "Azərsell"
+      - "Azercell Telecom"
+    aliases:
+      - "azercell operatoru"
+      - "azərcell şirkəti"
+    category: "mobile_operator"
+    priority: "high"
+    
+  nar:
+    names:
+      - "Nar"
+      - "Nar Mobile"
+      - "Nar mobil"
+      - "Nar Azerbaijan"
+    aliases:
+      - "nar operatoru"
+      - "nar şirkəti"
+    category: "mobile_operator"
+    priority: "high"
+    
+  bakcell:
+    names:
+      - "Bakcell"
+      - "Baksel"
+      - "Azerfon"
+      - "Bakcell LLC"
+    aliases:
+      - "bakcell operatoru"
+      - "baksel şirkəti"
+    category: "mobile_operator"
+    priority: "high"
+    
+  aztelekom:
+    names:
+      - "Aztelekom"
+      - "AzTelekom"
+      - "Aztelecom"
+      - "Azərtelecom"
+      - "Azərtelekom"
+    aliases:
+      - "az telekom"
+      - "aztelekom şirkəti"
+    category: "isp"
+    priority: "medium"
+    
+  delta_telecom:
+    names:
+      - "Delta Telecom"
+      - "Delta"
+    aliases:
+      - "delta internet"
+      - "delta şirkəti"
+    category: "isp"
+    priority: "medium"
+    
+  ultel:
+    names:
+      - "Ultel"
+      - "ULTEL"
+    aliases: []
+    category: "isp"
+    priority: "medium"
+    
+  azeronline:
+    names:
+      - "AzerOnline"
+      - "Azer Online"
+      - "Azəronlayn"
+    aliases:
+      - "azer online internet"
+    category: "isp"
+    priority: "medium"
+    
+  azerpocht:
+    names:
+      - "Azərpoçt"
+      - "Azerpocht"
+      - "AzerPost"
+      - "Azərbaycan Poçt"
+    aliases:
+      - "poçt xidməti"
+      - "poçt şirkəti"
+    category: "postal"
+    priority: "low"
+
+# Enhanced keyword categories with variations
+keywords:
+  services:
+    - "internet"
+    - "İnternet"
+    - "mobil rabitə"
+    - "mobil internet"
+    - "mobil"
+    - "mobile"
+    - "şəbəkə"
+    - "sebeke"
+    - "network"
+    - "əlaqə"
+    - "elaqe"
+    - "rabitə"
+    - "rabite"
+    - "telekommunikasiya"
+    - "telecom"
+    - "xidmət"
+    - "xidmet"
+    - "operator"
+    - "operatorlar"
+    - "provayder"
+    - "provider"
+    
+  quality:
+    - "sürət"
+    - "suret"
+    - "speed"
+    - "keyfiyyət"
+    - "keyfiyyet"
+    - "quality"
+    - "siqnal"
+    - "signal"
+    - "əhatə"
+    - "ehate"
+    - "coverage"
+    - "zona"
+    - "yavaş"
+    - "yavas"
+    - "slow"
+    - "yavaş internet"
+    - "kəsilmə"
+    - "kesilme"
+    - "nasazlıq"
+    - "nasazliq"
+    - "problem"
+    - "çatışmazlıq"
+    - "catismazliq"
+    
+  complaints:
+    - "şikayət"
+    - "sikayet"
+    - "complaint"
+    - "narazılıq"
+    - "naraziliq"
+    - "ərizə"
+    - "erize"
+    - "müraciət"
+    - "muraciet"
+    - "iddaa"
+    - "çatışmazlıq"
+    - "qüsur"
+    - "qusur"
+    
+  pricing:
+    - "tarif"
+    - "tarifler"
+    - "tariff"
+    - "qiymət"
+    - "qiymet"
+    - "price"
+    - "ödəniş"
+    - "odenis"
+    - "payment"
+    - "aylıq"
+    - "ayliq"
+    - "monthly"
+    - "paket"
+    - "package"
+    - "abunə"
+    - "abune"
+    - "subscription"
+    - "haqqı"
+    - "haqqi"
+    - "fee"
+    - "bahalaşma"
+    - "bahalasma"
+    - "ucuzlaşma"
+    - "endirim"
+    - "discount"
+    
+  regulation:
+    - "tənzimləmə"
+    - "tenzimleme"
+    - "regulation"
+    - "lisenziya"
+    - "license"
+    - "icazə"
+    - "icaze"
+    - "permit"
+    - "qaydalar"
+    - "qaida"
+    - "rules"
+    - "standart"
+    - "standard"
+    - "qanun"
+    - "law"
+    - "hüquq"
+    - "huquq"
+    - "nəzarət"
+    - "nezaret"
+    - "audit"
+    
+  technology:
+    - "5G"
+    - "4G"
+    - "3G"
+    - "LTE"
+    - "fiber"
+    - "optik"
+    - "optical"
+    - "texnologiya"
+    - "texnologiyalar"
+    - "technology"
+    - "innovasiya"
+    - "innovation"
+    - "rəqəmsallaşma"
+    - "reqemsallasma"
+    - "digital"
+    - "smart"
+    - "elektron"
+    - "electronic"
+    - "Wi-Fi"
+    - "WiFi"
+    
+  customer_service:
+    - "müştəri"
+    - "musteri"
+    - "customer"
+    - "müştəri xidməti"
+    - "musteri xidmeti"
+    - "dəstək"
+    - "destek"
+    - "support"
+    - "xidmət mərkəzi"
+    - "zəng mərkəzi"
+    - "call center"
+    - "əlaqə nömrəsi"
+    - "contact"
+    
+  competition:
+    - "rəqabət"
+    - "reqabet"
+    - "competition"
+    - "bazar"
+    - "market"
+    - "pay"
+    - "share"
+    - "lider"
+    - "leader"
+    - "müqayisə"
+    - "muqayise"
+    - "comparison"
+    
+  coverage:
+    - "əhatə dairəsi"
+    - "əhatə"
+    - "coverage"
+    - "region"
+    - "rayon"
+    - "district"
+    - "kənd"
+    - "village"
+    - "şəhər"
+    - "seher"
+    - "city"
+    - "ərazi"
+    - "erazi"
+    - "area"
+
+# Adjusted settings for better matching
+settings:
+  min_keyword_matches: 1
+  entity_weight: 2.5  # Increased from 2.0
+  keyword_weight: 1.0
+  case_sensitive: false
+  fuzzy_matching: true
+  min_confidence_score: 0.25  # Lowered from 0.3 for better recall
