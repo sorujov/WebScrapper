@@ -51,6 +51,7 @@ class WebSearchScraper:
         """
         self.logger = get_logger(__name__)
         self.config = Config()
+
         # Resolve config file relative to project root when a relative path is provided
         orig_path = Path(config_file)
         if orig_path.is_absolute():
@@ -61,6 +62,9 @@ class WebSearchScraper:
                 self.config_file = self.config.config_dir / rel
             except Exception:
                 self.config_file = self.config.config_dir / orig_path
+
+        self.config_file = Path(config_file)
+
 
         # Load search queries
         self.search_topics = {}

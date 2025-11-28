@@ -28,6 +28,7 @@ class Config:
         self.raw_data_dir = self.data_dir / "raw"
         self.processed_data_dir = self.data_dir / "processed"
         self.config_dir = self.project_root / "config"
+
         self.logs_dir = self.project_root / "logs"
 
         # Create directories if they don't exist
@@ -58,6 +59,7 @@ class Config:
 
         # OpenAI Configuration (PHASE-2.2 - Future)
         self.openai_api_key = os.getenv('OPENAI_API_KEY')
+
         self.openai_model = os.getenv('OPENAI_MODEL', 'gpt-4o-mini')
 
         # Email / logging defaults
@@ -90,6 +92,7 @@ class Config:
 
         return (len(missing) == 0, missing)
 
+
     def ensure_directories(self):
         """Create required directories used by the application."""
         self.project_root.mkdir(parents=True, exist_ok=True)
@@ -112,6 +115,11 @@ class Config:
             'log_level': self.log_level,
             'timezone': self.timezone,
         }
+
+    def __repr__(self):
+        """String representation of configuration."""
+        return f"Config(environment={self.environment}, debug={self.debug})"
+
 
     def __repr__(self):
         """String representation of configuration."""
